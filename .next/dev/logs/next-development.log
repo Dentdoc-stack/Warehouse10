@@ -1,0 +1,395 @@
+[00:00:01.487] Server  LOG     ✓ Ready in 1041ms
+[00:00:12.522] Server  LOG     ○ Compiling / ...
+[00:00:16.402] Server  LOG     Initializing data cache...
+[00:00:16.403] Server  LOG     Refreshing cache from Google Sheets...
+[00:00:16.404] Server  LOG     === STARTING DATA INGESTION ===
+[00:00:16.404] Server  LOG     Fetching published XLSX sheets for task data...
+[00:00:16.427] Server  LOG     Extracting compliance data from published XLSX files...
+[00:00:16.427] Server  LOG     📋 Fetching compliance for Bemonc7-rehab...
+[00:00:16.430] Server  LOG     Extracting IPC data from published XLSX files...
+[00:00:16.430] Server  LOG     📋 Fetching IPC data for Bemonc7-rehab...
+[00:00:16.444] Server  LOG     [TASKS] Cache not initialized, initializing now...
+[00:00:16.445] Server  LOG     Waiting for ongoing initialization...
+[00:00:16.541] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.541] Browser LOG     Loading data from backend cache...
+[00:00:17.619] Server  LOG     [IPCData] Starting to parse IPC data...
+[00:00:17.620] Server  LOG     [IPCData] Sheet !ref: "A1:AD125"
+[00:00:17.624] Server  LOG     [IPCData] All sheet keys: ["A1","B1","C1","D1","E1","F1","G1","H1","I1","J1","K1","L1","M1","N1","O1","P1","Q1","R1","S1","T1","U1","V1","W1","X1","Y1","Z1","AA1","AB1","AC1","AD1","A2","B2","C2","D2","E2","F2","G2","H2","I2","J2","M2","N2","O2","P2","V2","W2","X2","AD2","A3","B3"]
+[00:00:17.624] Server  LOG     [IPCData] Reading Row 2, Column 24 (Y2)...
+[00:00:17.624] Server  LOG     [IPCData] Cell Y2 raw value: undefined
+[00:00:17.625] Server  LOG     [IPCData] Cell Y2: value="null", parsed="null"
+[00:00:17.625] Server  LOG     [IPCData] Reading Row 2, Column 25 (Z2)...
+[00:00:17.625] Server  LOG     [IPCData] Cell Z2 raw value: undefined
+[00:00:17.628] Server  LOG     [IPCData] Cell Z2: value="null", parsed="null"
+[00:00:17.628] Server  LOG     [IPCData] Reading Row 2, Column 26 (AA2)...
+[00:00:17.629] Server  LOG     [IPCData] Cell AA2 raw value: undefined
+[00:00:17.629] Server  LOG     [IPCData] Cell AA2: value="null", parsed="null"
+[00:00:17.629] Server  LOG     [IPCData] Reading Row 2, Column 27 (AB2)...
+[00:00:17.630] Server  LOG     [IPCData] Cell AB2 raw value: undefined
+[00:00:17.630] Server  LOG     [IPCData] Cell AB2: value="null", parsed="null"
+[00:00:17.630] Server  LOG     [IPCData] Reading Row 2, Column 28 (AC2)...
+[00:00:17.631] Server  LOG     [IPCData] Cell AC2 raw value: undefined
+[00:00:17.631] Server  LOG     [IPCData] Cell AC2: value="null", parsed="null"
+[00:00:17.633] Server  LOG     [IPCData] Reading Row 2, Column 29 (AD2)...
+[00:00:17.634] Server  LOG     [IPCData] Cell AD2 raw value: {}
+[00:00:17.634] Server  LOG     [IPCData] Cell AD2: value="not submitted", parsed="not submitted"
+[00:00:17.635] Server  LOG     [IPCData] Final parsed records: [{...},{...},{...},{...},{...},{...}]
+[00:00:17.636] Server  LOG     [IPCData] Non-null records: 1
+[00:00:17.637] Server  LOG     ✅ IPC data extracted: {}
+[00:00:17.758] Server  LOG     📋 Bemonc7-rehab - Total rows: 124
+[00:00:17.759] Server  LOG     📋 Bemonc7-rehab - Column headers: ["package_id","package_name","district","site_id","site_name","discipline","task_name","planned_start","planned_finish","planned_duration_days","actual_start","actual_finish","progress_pct","Variance","delay_flag_calc","last_updated","remarks","before_photo_share_url","before_photo_direct_url","after_photo_share_url","after_photo_direct_url","No_of_Staff_RFB","CESMPS_Submitted","OHS_Measures","IPC 1","IPC 2","IPC 3","IPC 4","IPC 5","IPC 6"]
+[00:00:17.759] Server  LOG     📋 Bemonc7-rehab - Row 2 data: {}
+[00:00:17.760] Server  LOG     ✅ Fetched 124 rows from Bemonc7-rehab
+[00:00:17.845] Server  LOG     📋 Bemonc7-rehab - Total rows: 124
+[00:00:17.845] Server  LOG     📋 Bemonc7-rehab - Row 1 columns: ["package_id","package_name","district","site_id","site_name","discipline","task_name","planned_start","planned_finish","planned_duration_days","actual_start","actual_finish","progress_pct","Variance","delay_flag_calc","last_updated","remarks","before_photo_share_url","before_photo_direct_url","after_photo_share_url","after_photo_direct_url","No_of_Staff_RFB","CESMPS_Submitted","OHS_Measures","IPC 1","IPC 2","IPC 3","IPC 4","IPC 5","IPC 6"]
+[00:00:17.846] Server  LOG     📋 Bemonc7-rehab - Row 1 data: {}
+[00:00:17.846] Server  LOG     ✅ Bemonc7-rehab - Found Staff RFB at "No_of_Staff_RFB": No
+[00:00:17.846] Server  LOG     ✅ Bemonc7-rehab - Found CESMPS at "CESMPS_Submitted": No
+[00:00:17.846] Server  LOG     ✅ Bemonc7-rehab - Found OHS at "OHS_Measures": No
+[00:00:17.846] Server  LOG     📋 Bemonc7-rehab - Final raw data: {}
+[00:00:17.847] Server  LOG     ✅ Compliance for Bemonc7-rehab: NON_COMPLIANT
+[00:00:17.871] Server  LOG     Mapped 124 tasks from 124 raw rows
+[00:00:17.874] Server  LOG     Deduplicated to 112 unique tasks
+[00:00:17.875] Server  LOG     Aggregated into 4 sites
+[00:00:17.876] Server  LOG     === VALIDATING DATA INTEGRITY ===
+[00:00:17.876] Server  LOG     ✅ Site count: 4
+[00:00:17.876] Server  LOG     ✅ KPI totalSites matches: 4
+[00:00:17.876] Server  LOG     ✅ All 100% sites have all tasks completed
+[00:00:17.876] Server  LOG     ✅ No negative progress values
+[00:00:17.877] Server  LOG     === VALIDATION PASSED ===
+[00:00:17.877] Server  LOG     Package compliance: 0 compliant, 1 non-compliant
+[00:00:17.877] Server  LOG     === INGESTION COMPLETE (1473ms) ===
+[00:00:17.877] Server  LOG     ✅ Cache refreshed successfully at 2026-02-05T16:35:59.878Z
+[00:00:17.878] Server  LOG     Auto-refresh enabled (interval: 1800s)
+[00:00:17.878] Server  LOG     ✅ Cache initialization complete
+[00:00:18.320] Browser LOG     ✅ Compliance data loaded: {"compliant":0,"nonCompliant":1,"total":1,"unknown":0}
+[00:00:18.320] Browser LOG     [Page] IPC data received from API: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:00:18.320] Browser LOG     ✅ IPC data loaded: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:00:18.320] Browser LOG     ✅ Successfully loaded 112 tasks from backend
+[00:00:18.320] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:00:18.320] Browser LOG     [IPCCard] Records count: 6
+[00:00:18.320] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:00:18.320] Browser LOG     [IPCCard] Records count: 6
+[00:00:18.320] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:00:18.320] Browser LOG     Total unique sites: 4
+[00:00:18.320] Browser LOG     Sum of bucket totals: 4
+[00:00:18.320] Browser LOG     Match: ✅
+[00:00:18.320] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:00:18.320] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     ===========================================
+[00:00:18.320] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:00:18.320] Browser LOG     Total unique sites: 4
+[00:00:18.320] Browser LOG     Sum of bucket totals: 4
+[00:00:18.320] Browser LOG     Match: ✅
+[00:00:18.320] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:00:18.320] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:00:18.320] Browser LOG     ===========================================
+[00:00:18.320] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:00:18.320] Browser LOG     Total tasks: 112
+[00:00:18.320] Browser LOG     Tasks without schedule_bucket: 0
+[00:00:18.320] Browser LOG     Overdue tasks: 0
+[00:00:18.320] Browser LOG     Stalled tasks: 0
+[00:00:18.320] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:00:18.320] Browser LOG     ===================================
+[00:00:18.320] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:00:18.320] Browser LOG     Total tasks: 112
+[00:00:18.320] Browser LOG     Tasks without schedule_bucket: 0
+[00:00:18.320] Browser LOG     Overdue tasks: 0
+[00:00:18.320] Browser LOG     Stalled tasks: 0
+[00:00:18.320] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:00:18.320] Browser LOG     ===================================
+[00:00:18.320] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `TableBody`.  It was passed a child from SiteTable.
+[00:00:26.016] Browser ERROR   unhandledRejection: i: Failed to connect to MetaMask
+[00:01:42.285] Server  LOG     ✓ Compiled in 1214ms
+[00:02:48.913] Server  LOG     ✓ Compiled in 126ms
+[00:05:15.149] Server  LOG     [TASKS] Cache not initialized, initializing now...
+[00:05:15.150] Server  LOG     Initializing data cache...
+[00:05:15.150] Server  LOG     Refreshing cache from Google Sheets...
+[00:05:15.150] Server  LOG     === STARTING DATA INGESTION ===
+[00:05:15.151] Server  LOG     Fetching published XLSX sheets for task data...
+[00:05:15.153] Server  LOG     Extracting compliance data from published XLSX files...
+[00:05:15.154] Server  LOG     📋 Fetching compliance for Bemonc7-rehab...
+[00:05:15.156] Server  LOG     Extracting IPC data from published XLSX files...
+[00:05:15.156] Server  LOG     📋 Fetching IPC data for Bemonc7-rehab...
+[00:05:15.169] Server  LOG     Waiting for ongoing initialization...
+[00:05:15.339] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:15.339] Browser LOG     Loading data from backend cache...
+[00:05:16.370] Server  LOG     [IPCData] Starting to parse IPC data...
+[00:05:16.370] Server  LOG     [IPCData] Sheet !ref: "A1:AD125"
+[00:05:16.371] Server  LOG     [IPCData] All sheet keys: ["A1","B1","C1","D1","E1","F1","G1","H1","I1","J1","K1","L1","M1","N1","O1","P1","Q1","R1","S1","T1","U1","V1","W1","X1","Y1","Z1","AA1","AB1","AC1","AD1","A2","B2","C2","D2","E2","F2","G2","H2","I2","J2","M2","N2","O2","P2","V2","W2","X2","AD2","A3","B3"]
+[00:05:16.371] Server  LOG     [IPCData] Reading Row 2, Column 24 (Y2)...
+[00:05:16.371] Server  LOG     [IPCData] Cell Y2 raw value: undefined
+[00:05:16.371] Server  LOG     [IPCData] Cell Y2: value="null", parsed="null"
+[00:05:16.371] Server  LOG     [IPCData] Reading Row 2, Column 25 (Z2)...
+[00:05:16.371] Server  LOG     [IPCData] Cell Z2 raw value: undefined
+[00:05:16.372] Server  LOG     [IPCData] Cell Z2: value="null", parsed="null"
+[00:05:16.372] Server  LOG     [IPCData] Reading Row 2, Column 26 (AA2)...
+[00:05:16.372] Server  LOG     [IPCData] Cell AA2 raw value: undefined
+[00:05:16.372] Server  LOG     [IPCData] Cell AA2: value="null", parsed="null"
+[00:05:16.372] Server  LOG     [IPCData] Reading Row 2, Column 27 (AB2)...
+[00:05:16.372] Server  LOG     [IPCData] Cell AB2 raw value: undefined
+[00:05:16.373] Server  LOG     [IPCData] Cell AB2: value="null", parsed="null"
+[00:05:16.373] Server  LOG     [IPCData] Reading Row 2, Column 28 (AC2)...
+[00:05:16.373] Server  LOG     [IPCData] Cell AC2 raw value: undefined
+[00:05:16.373] Server  LOG     [IPCData] Cell AC2: value="null", parsed="null"
+[00:05:16.373] Server  LOG     [IPCData] Reading Row 2, Column 29 (AD2)...
+[00:05:16.373] Server  LOG     [IPCData] Cell AD2 raw value: {}
+[00:05:16.374] Server  LOG     [IPCData] Cell AD2: value="not submitted", parsed="not submitted"
+[00:05:16.374] Server  LOG     [IPCData] Final parsed records: [{...},{...},{...},{...},{...},{...}]
+[00:05:16.374] Server  LOG     [IPCData] Non-null records: 1
+[00:05:16.374] Server  LOG     ✅ IPC data extracted: {}
+[00:05:16.409] Server  LOG     📋 Bemonc7-rehab - Total rows: 124
+[00:05:16.409] Server  LOG     📋 Bemonc7-rehab - Column headers: ["package_id","package_name","district","site_id","site_name","discipline","task_name","planned_start","planned_finish","planned_duration_days","actual_start","actual_finish","progress_pct","Variance","delay_flag_calc","last_updated","remarks","before_photo_share_url","before_photo_direct_url","after_photo_share_url","after_photo_direct_url","No_of_Staff_RFB","CESMPS_Submitted","OHS_Measures","IPC 1","IPC 2","IPC 3","IPC 4","IPC 5","IPC 6"]
+[00:05:16.410] Server  LOG     📋 Bemonc7-rehab - Row 2 data: {}
+[00:05:16.410] Server  LOG     ✅ Fetched 124 rows from Bemonc7-rehab
+[00:05:16.525] Server  LOG     📋 Bemonc7-rehab - Total rows: 124
+[00:05:16.526] Server  LOG     📋 Bemonc7-rehab - Row 1 columns: ["package_id","package_name","district","site_id","site_name","discipline","task_name","planned_start","planned_finish","planned_duration_days","actual_start","actual_finish","progress_pct","Variance","delay_flag_calc","last_updated","remarks","before_photo_share_url","before_photo_direct_url","after_photo_share_url","after_photo_direct_url","No_of_Staff_RFB","CESMPS_Submitted","OHS_Measures","IPC 1","IPC 2","IPC 3","IPC 4","IPC 5","IPC 6"]
+[00:05:16.527] Server  LOG     📋 Bemonc7-rehab - Row 1 data: {}
+[00:05:16.527] Server  LOG     ✅ Bemonc7-rehab - Found Staff RFB at "No_of_Staff_RFB": No
+[00:05:16.527] Server  LOG     ✅ Bemonc7-rehab - Found CESMPS at "CESMPS_Submitted": No
+[00:05:16.527] Server  LOG     ✅ Bemonc7-rehab - Found OHS at "OHS_Measures": No
+[00:05:16.527] Server  LOG     📋 Bemonc7-rehab - Final raw data: {}
+[00:05:16.528] Server  LOG     ✅ Compliance for Bemonc7-rehab: NON_COMPLIANT
+[00:05:16.549] Server  LOG     Mapped 124 tasks from 124 raw rows
+[00:05:16.552] Server  LOG     Deduplicated to 112 unique tasks
+[00:05:16.553] Server  LOG     Aggregated into 4 sites
+[00:05:16.554] Server  LOG     === VALIDATING DATA INTEGRITY ===
+[00:05:16.554] Server  LOG     ✅ Site count: 4
+[00:05:16.554] Server  LOG     ✅ KPI totalSites matches: 4
+[00:05:16.555] Server  LOG     ✅ All 100% sites have all tasks completed
+[00:05:16.555] Server  LOG     ✅ No negative progress values
+[00:05:16.555] Server  LOG     === VALIDATION PASSED ===
+[00:05:16.555] Server  LOG     Package compliance: 0 compliant, 1 non-compliant
+[00:05:16.556] Server  LOG     === INGESTION COMPLETE (1405ms) ===
+[00:05:16.556] Server  LOG     ✅ Cache refreshed successfully at 2026-02-05T16:40:58.557Z
+[00:05:16.556] Server  LOG     Auto-refresh enabled (interval: 1800s)
+[00:05:16.556] Server  LOG     ✅ Cache initialization complete
+[00:05:17.961] Browser LOG     ✅ Compliance data loaded: {"compliant":0,"nonCompliant":1,"total":1,"unknown":0}
+[00:05:17.961] Browser LOG     [Page] IPC data received from API: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:05:17.961] Browser LOG     ✅ IPC data loaded: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:05:17.961] Browser LOG     ✅ Successfully loaded 112 tasks from backend
+[00:05:17.961] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:05:17.961] Browser LOG     [IPCCard] Records count: 6
+[00:05:17.961] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:05:17.961] Browser LOG     [IPCCard] Records count: 6
+[00:05:17.961] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:05:17.961] Browser LOG     Total unique sites: 4
+[00:05:17.961] Browser LOG     Sum of bucket totals: 4
+[00:05:17.961] Browser LOG     Match: ✅
+[00:05:17.961] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:05:17.961] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     ===========================================
+[00:05:17.961] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:05:17.961] Browser LOG     Total unique sites: 4
+[00:05:17.961] Browser LOG     Sum of bucket totals: 4
+[00:05:17.961] Browser LOG     Match: ✅
+[00:05:17.961] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:05:17.961] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:05:17.961] Browser LOG     ===========================================
+[00:05:17.961] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:05:17.961] Browser LOG     Total tasks: 112
+[00:05:17.961] Browser LOG     Tasks without schedule_bucket: 0
+[00:05:17.961] Browser LOG     Overdue tasks: 0
+[00:05:17.961] Browser LOG     Stalled tasks: 0
+[00:05:17.961] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:05:17.961] Browser LOG     ===================================
+[00:05:17.961] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:05:17.961] Browser LOG     Total tasks: 112
+[00:05:17.961] Browser LOG     Tasks without schedule_bucket: 0
+[00:05:17.961] Browser LOG     Overdue tasks: 0
+[00:05:17.961] Browser LOG     Stalled tasks: 0
+[00:05:17.961] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:05:17.961] Browser LOG     ===================================
+[00:05:17.961] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `TableBody`.  It was passed a child from SiteTable.
+[00:05:18.890] Server  LOG     ✓ Compiled in 293ms
+[00:05:24.800] Browser ERROR   unhandledRejection: i: Failed to connect to MetaMask
+[00:06:10.712] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:10.712] Browser LOG     Loading data from backend cache...
+[00:06:10.712] Browser LOG     ✅ Compliance data loaded: {"compliant":0,"nonCompliant":1,"total":1,"unknown":0}
+[00:06:10.712] Browser LOG     [Page] IPC data received from API: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:06:10.712] Browser LOG     ✅ IPC data loaded: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:06:10.712] Browser LOG     ✅ Successfully loaded 112 tasks from backend
+[00:06:10.712] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:06:10.712] Browser LOG     [IPCCard] Records count: 6
+[00:06:10.712] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:06:10.712] Browser LOG     [IPCCard] Records count: 6
+[00:06:10.712] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:06:10.712] Browser LOG     Total unique sites: 4
+[00:06:10.712] Browser LOG     Sum of bucket totals: 4
+[00:06:10.712] Browser LOG     Match: ✅
+[00:06:10.712] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:06:10.712] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     ===========================================
+[00:06:10.712] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:06:10.712] Browser LOG     Total unique sites: 4
+[00:06:10.712] Browser LOG     Sum of bucket totals: 4
+[00:06:10.712] Browser LOG     Match: ✅
+[00:06:10.712] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:06:10.712] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:06:10.712] Browser LOG     ===========================================
+[00:06:10.713] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:06:10.713] Browser LOG     Total tasks: 112
+[00:06:10.713] Browser LOG     Tasks without schedule_bucket: 0
+[00:06:10.713] Browser LOG     Overdue tasks: 0
+[00:06:10.713] Browser LOG     Stalled tasks: 0
+[00:06:10.713] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:06:10.713] Browser LOG     ===================================
+[00:06:10.713] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:06:10.713] Browser LOG     Total tasks: 112
+[00:06:10.713] Browser LOG     Tasks without schedule_bucket: 0
+[00:06:10.713] Browser LOG     Overdue tasks: 0
+[00:06:10.713] Browser LOG     Stalled tasks: 0
+[00:06:10.713] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:06:10.713] Browser LOG     ===================================
+[00:06:10.713] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `TableBody`.  It was passed a child from SiteTable.
+[00:06:18.834] Browser ERROR   unhandledRejection: i: Failed to connect to MetaMask
+[00:07:38.425] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:07:38.425] Browser LOG     [IPCCard] Records count: 6
+[00:07:38.425] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:07:38.425] Browser LOG     [IPCCard] Records count: 6
+[00:07:38.425] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:07:38.425] Browser LOG     Total unique sites: 4
+[00:07:38.425] Browser LOG     Sum of bucket totals: 4
+[00:07:38.425] Browser LOG     Match: ✅
+[00:07:38.425] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:07:38.425] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.425] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.425] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.425] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.425] Browser LOG     ===========================================
+[00:07:38.425] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:07:38.425] Browser LOG     Total unique sites: 4
+[00:07:38.425] Browser LOG     Sum of bucket totals: 4
+[00:07:38.425] Browser LOG     Match: ✅
+[00:07:38.425] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:07:38.426] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.426] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.426] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.426] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:38.426] Browser LOG     ===========================================
+[00:07:38.426] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:07:38.426] Browser LOG     Total tasks: 112
+[00:07:38.426] Browser LOG     Tasks without schedule_bucket: 0
+[00:07:38.426] Browser LOG     Overdue tasks: 0
+[00:07:38.426] Browser LOG     Stalled tasks: 0
+[00:07:38.426] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:07:38.426] Browser LOG     ===================================
+[00:07:38.426] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:07:38.426] Browser LOG     Total tasks: 112
+[00:07:38.426] Browser LOG     Tasks without schedule_bucket: 0
+[00:07:38.426] Browser LOG     Overdue tasks: 0
+[00:07:38.426] Browser LOG     Stalled tasks: 0
+[00:07:38.426] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:07:38.426] Browser LOG     ===================================
+[00:07:40.790] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:07:40.790] Browser LOG     [IPCCard] Records count: 6
+[00:07:40.790] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:07:40.790] Browser LOG     [IPCCard] Records count: 6
+[00:07:40.790] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:07:40.790] Browser LOG     Total unique sites: 1
+[00:07:40.790] Browser LOG     Sum of bucket totals: 1
+[00:07:40.790] Browser LOG     Match: ✅
+[00:07:40.790] Browser LOG     0-25%: counts=1, total=1, match=✅, pctSum=100.00%
+[00:07:40.790] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.790] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.790] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.790] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.790] Browser LOG     ===========================================
+[00:07:40.790] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:07:40.790] Browser LOG     Total unique sites: 1
+[00:07:40.790] Browser LOG     Sum of bucket totals: 1
+[00:07:40.790] Browser LOG     Match: ✅
+[00:07:40.791] Browser LOG     0-25%: counts=1, total=1, match=✅, pctSum=100.00%
+[00:07:40.791] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.791] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.791] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.791] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:07:40.791] Browser LOG     ===========================================
+[00:07:40.791] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:07:40.791] Browser LOG     Total tasks: 28
+[00:07:40.791] Browser LOG     Tasks without schedule_bucket: 0
+[00:07:40.791] Browser LOG     Overdue tasks: 0
+[00:07:40.791] Browser LOG     Stalled tasks: 0
+[00:07:40.791] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":6,"on-track":22}
+[00:07:40.791] Browser LOG     ===================================
+[00:07:40.791] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:07:40.791] Browser LOG     Total tasks: 28
+[00:07:40.791] Browser LOG     Tasks without schedule_bucket: 0
+[00:07:40.791] Browser LOG     Overdue tasks: 0
+[00:07:40.791] Browser LOG     Stalled tasks: 0
+[00:07:40.791] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":6,"on-track":22}
+[00:07:40.791] Browser LOG     ===================================
+[00:07:41.156] Server  LOG     ✓ Compiled in 89ms
+[00:08:03.313] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:03.313] Browser LOG     Loading data from backend cache...
+[00:08:03.313] Browser LOG     ✅ Compliance data loaded: {"compliant":0,"nonCompliant":1,"total":1,"unknown":0}
+[00:08:03.313] Browser LOG     [Page] IPC data received from API: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:08:03.313] Browser LOG     ✅ IPC data loaded: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:08:03.313] Browser LOG     ✅ Successfully loaded 112 tasks from backend
+[00:08:03.313] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:08:03.313] Browser LOG     [IPCCard] Records count: 6
+[00:08:03.313] Browser LOG     [IPCCard] Received ipcData: {"records":[{"ipcNumber":"IPC 1","status":null},{"ipcNumber":"IPC 2","status":null},{"ipcNumber":"IPC 3","status":null},{"ipcNumber":"IPC 4","status":null},{"ipcNumber":"IPC 5","status":null},{"ipcNumber":"IPC 6","status":"not submitted"}]}
+[00:08:03.313] Browser LOG     [IPCCard] Records count: 6
+[00:08:03.313] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:08:03.313] Browser LOG     Total unique sites: 4
+[00:08:03.313] Browser LOG     Sum of bucket totals: 4
+[00:08:03.313] Browser LOG     Match: ✅
+[00:08:03.313] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:08:03.313] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     ===========================================
+[00:08:03.313] Browser LOG     === SCHEDULE HEALTH BY STAGE VALIDATION ===
+[00:08:03.313] Browser LOG     Total unique sites: 4
+[00:08:03.313] Browser LOG     Sum of bucket totals: 4
+[00:08:03.313] Browser LOG     Match: ✅
+[00:08:03.313] Browser LOG     0-25%: counts=4, total=4, match=✅, pctSum=100.00%
+[00:08:03.313] Browser LOG     26-50%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     51-75%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     76-99%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     100%: counts=0, total=0, match=✅, pctSum=0.00%
+[00:08:03.313] Browser LOG     ===========================================
+[00:08:03.313] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:08:03.313] Browser LOG     Total tasks: 112
+[00:08:03.313] Browser LOG     Tasks without schedule_bucket: 0
+[00:08:03.313] Browser LOG     Overdue tasks: 0
+[00:08:03.313] Browser LOG     Stalled tasks: 0
+[00:08:03.313] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:08:03.313] Browser LOG     ===================================
+[00:08:03.313] Browser LOG     === SCHEDULE PERFORMANCE DEBUG ===
+[00:08:03.313] Browser LOG     Total tasks: 112
+[00:08:03.313] Browser LOG     Tasks without schedule_bucket: 0
+[00:08:03.313] Browser LOG     Overdue tasks: 0
+[00:08:03.313] Browser LOG     Stalled tasks: 0
+[00:08:03.313] Browser LOG     Buckets: {"ahead":0,"at-risk":0,"delayed":23,"on-track":89}
+[00:08:03.313] Browser LOG     ===================================
+[00:08:03.313] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `TableBody`.  It was passed a child from SiteTable.
+[00:08:13.026] Browser ERROR   unhandledRejection: i: Failed to connect to MetaMask
+[00:09:26.860] Server  LOG     ✓ Compiled in 97ms

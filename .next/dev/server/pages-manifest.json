@@ -1,0 +1,4 @@
+{
+  "/api/compliance": "pages/api/compliance.js",
+  "/api/tasks": "pages/api/tasks.js"
+}
